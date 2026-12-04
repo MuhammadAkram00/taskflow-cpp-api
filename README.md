@@ -155,9 +155,7 @@ HTTP response ← JSON + status code ← task / error ← prepared statements
 
 **Tradeoffs:** SQLite keeps setup small. A mutex protects a shared connection and the whole partial-update operation, so database requests are serialized within one server process. WAL mode provides durable local storage. This is a single-user, local portfolio project: it binds only to loopback and does not implement authentication, TLS, rate limiting, schema migrations, or coordination between multiple server processes. Those are future improvements before any public deployment.
 
-## Development
 
-Created as an AI-assisted portfolio learning project for Muhammad Akram. The repository includes the complete source and tests so its behavior can be inspected, reproduced, and extended. No production usage or performance claims are implied.
 
 ## License
 
